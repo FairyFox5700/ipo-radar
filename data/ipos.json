@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:42:13Z",
+  "generatedAt": "2026-12-15T01:51:52Z",
   "sourcePolicy": "Primary filings and official exchange or issuer notices are preferred. Unknown terms remain null.",
   "records": [
     {
@@ -11,7 +11,7 @@
       "country": "United States",
       "exchange": "Nasdaq Capital Market (applied)",
       "sector": "Nuclear technology",
-      "status": "Amended",
+      "status": "Effective",
       "expectedDate": null,
       "dateConfidence": "unknown",
       "price": {
@@ -21,7 +21,7 @@
       },
       "shares": 3100000,
       "dealSize": "$15.5m–$21.7m",
-      "filedAt": "2026-11-20",
+      "filedAt": "2026-12-11",
       "summary": "Laser isotope separation technology developer; listing approval and timing remain pending.",
       "scores": {
         "quality": 43,
@@ -49,6 +49,12 @@
       ],
       "sources": [
         {
+          "title": "SEC EFFECT — 2026-12-11",
+          "publisher": "U.S. SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1973276/999999999526003802/xslEFFECTX01/primary_doc.xml",
+          "type": "filing"
+        },
+        {
           "title": "SEC S-1/A — 2026-11-20",
           "publisher": "U.S. SEC",
           "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053406/forms-1a.htm",
@@ -61,7 +67,7 @@
           "type": "filing"
         }
       ],
-      "lastVerified": "2026-11-21T14:41:45Z"
+      "lastVerified": "2026-12-15T01:51:51Z"
     },
     {
       "id": "nscale-uk-2026",
@@ -324,7 +330,7 @@
   ],
   "refresh": {
     "secRecordsChecked": 4,
-    "recordsChanged": 0,
+    "recordsChanged": 1,
     "errors": []
   }
 }
